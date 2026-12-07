@@ -7,13 +7,13 @@
 }: {
   asyraf-agent-skills = {
     pname = "asyraf-agent-skills";
-    version = "v3.3.0";
+    version = "v3.7.0";
     src = fetchFromGitHub {
       owner = "AsyrafHussin";
       repo = "agent-skills";
-      rev = "v3.3.0";
+      rev = "v3.7.0";
       fetchSubmodules = false;
-      sha256 = "sha256-rkgHqJMqQXTE5bFZkp13AYPb3TYEnwAa6dRUQ9Sk3FA=";
+      sha256 = "sha256-EMzZi3oTlIwcAZVBhZqrkygEVSAUJxOt0mNy7WWXDss=";
     };
   };
   figma-desktop = {
@@ -26,13 +26,13 @@
   };
   i-have-adhd = {
     pname = "i-have-adhd";
-    version = "v0.4.1";
+    version = "v0.5.0";
     src = fetchFromGitHub {
       owner = "ayghri";
       repo = "i-have-adhd";
-      rev = "v0.4.1";
+      rev = "v0.5.0";
       fetchSubmodules = false;
-      sha256 = "sha256-GTqrnZxQvzo/ogAuUrffkOaMK1BYm/4rAZsnfmDt7DU=";
+      sha256 = "sha256-ptb/D+74lo0JKse+QCCSVxWzhlqYbqY71lbrulchvNM=";
     };
   };
   ponytail = {
@@ -48,13 +48,13 @@
   };
   pulls-review = {
     pname = "pulls-review";
-    version = "v0.3.4";
+    version = "v0.3.5";
     src = fetchFromGitHub {
       owner = "antfu";
       repo = "pulls.review";
-      rev = "v0.3.4";
+      rev = "v0.3.5";
       fetchSubmodules = false;
-      sha256 = "sha256-0eWdUAe8mpf57XV7PMTOe4HmFpoLREf7uD7GlFACQDM=";
+      sha256 = "sha256-CF5f4GxiZ84AhYbnQFx59BIe+sOOSgyLEHXGvXUF9OE=";
     };
   };
   sweethome3d-mcp-plugin = {
@@ -67,13 +67,13 @@
   };
   visual-explainer = {
     pname = "visual-explainer";
-    version = "v0.15.0";
+    version = "v0.16.0";
     src = fetchFromGitHub {
       owner = "nicobailon";
       repo = "visual-explainer";
-      rev = "v0.15.0";
+      rev = "v0.16.0";
       fetchSubmodules = false;
-      sha256 = "sha256-oAod2Oc0wqlGjpbrbzlIq7RA5eeYsJMqHuzNqoRK0tU=";
+      sha256 = "sha256-Jneuxpuy+Ts41YTJBaKvgwgMQNqAwfGp6tYnJNP0Ie4=";
     };
   };
 }

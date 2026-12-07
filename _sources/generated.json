@@ -13,12 +13,12 @@
             "name": null,
             "owner": "AsyrafHussin",
             "repo": "agent-skills",
-            "rev": "v3.3.0",
-            "sha256": "sha256-rkgHqJMqQXTE5bFZkp13AYPb3TYEnwAa6dRUQ9Sk3FA=",
+            "rev": "v3.7.0",
+            "sha256": "sha256-EMzZi3oTlIwcAZVBhZqrkygEVSAUJxOt0mNy7WWXDss=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v3.3.0"
+        "version": "v3.7.0"
     },
     "figma-desktop": {
         "cargoLock": null,
@@ -49,12 +49,12 @@
             "name": null,
             "owner": "ayghri",
             "repo": "i-have-adhd",
-            "rev": "v0.4.1",
-            "sha256": "sha256-GTqrnZxQvzo/ogAuUrffkOaMK1BYm/4rAZsnfmDt7DU=",
+            "rev": "v0.5.0",
+            "sha256": "sha256-ptb/D+74lo0JKse+QCCSVxWzhlqYbqY71lbrulchvNM=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.4.1"
+        "version": "v0.5.0"
     },
     "ponytail": {
         "cargoLock": null,
@@ -91,12 +91,12 @@
             "name": null,
             "owner": "antfu",
             "repo": "pulls.review",
-            "rev": "v0.3.4",
-            "sha256": "sha256-0eWdUAe8mpf57XV7PMTOe4HmFpoLREf7uD7GlFACQDM=",
+            "rev": "v0.3.5",
+            "sha256": "sha256-CF5f4GxiZ84AhYbnQFx59BIe+sOOSgyLEHXGvXUF9OE=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.3.4"
+        "version": "v0.3.5"
     },
     "sweethome3d-mcp-plugin": {
         "cargoLock": null,
@@ -127,11 +127,11 @@
             "name": null,
             "owner": "nicobailon",
             "repo": "visual-explainer",
-            "rev": "v0.15.0",
-            "sha256": "sha256-oAod2Oc0wqlGjpbrbzlIq7RA5eeYsJMqHuzNqoRK0tU=",
+            "rev": "v0.16.0",
+            "sha256": "sha256-Jneuxpuy+Ts41YTJBaKvgwgMQNqAwfGp6tYnJNP0Ie4=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.15.0"
+        "version": "v0.16.0"
     }
 }

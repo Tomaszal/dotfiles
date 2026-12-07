@@ -8,13 +8,8 @@
       ...
     }: {
       home.packages =
-        (with mv.fast.latest; [pinta vlc])
+        (with mv.fast.latest; [obs-studio pinta vlc])
         ++ [pkgs.spotify];
-
-      programs.obs-studio = {
-        enable = true;
-        package = mv.fast.latest.obs-studio.eval;
-      };
     };
   };
 }
