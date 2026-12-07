@@ -56,7 +56,7 @@ tasks:
     preset: utility
 
   nvfetcher:
-    command: nvfetcher
+    command: bash .moon/scripts/nvfetcher.sh
     deps:
       - target: rehash
         type: cleanup

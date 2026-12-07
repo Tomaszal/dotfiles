@@ -1,6 +1,9 @@
 # Dev tools
 .direnv
 
+# nvfetcher runtime credentials
+/.nvfetcher-keyfile.*
+
 # Nix build results
 result
 /*.qcow2
