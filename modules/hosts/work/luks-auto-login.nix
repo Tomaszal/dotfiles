@@ -9,7 +9,6 @@
       lib,
       ...
     }: {
-      boot.initrd.systemd.enable = true;
       services.displayManager.autoLogin.user = user.userName;
 
       # Autologin unlocks the GNOME login keyring using the LUKS passphrase

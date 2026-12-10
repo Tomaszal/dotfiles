@@ -5,26 +5,16 @@
     sources,
     ...
   }: let
-    unwrappedApplication = pkgs.sweethome3d.application.overrideAttrs (old: {
-      # Java2D OpenGL produced blank menus under Cinnamon. The bundled Java 3D
-      # 1.5.2 renderer avoids the newer renderer's NVIDIA GLX context failure.
-      postInstall =
-        (old.postInstall or "")
-        + ''
-          substituteInPlace $out/bin/sweethome3d \
-            --replace-fail \
-              "-Dsun.java2d.opengl=true" \
-              "-Dsun.java2d.opengl=false -Dcom.eteks.sweethome3d.j3d.version=1.5.2"
-        '';
-    });
-
     # Run the X11 application through xpra to avoid the severe XWayland lag
     # observed on the NVIDIA host without requiring a separate X11 desktop.
     launcher = pkgs.writeShellApplication {
       name = "sweethome3d";
       text = ''
+        # The bundled 1.5.2 renderer avoids an NVIDIA GLX context failure.
         printf -v childCommand '%q ' \
-          "${unwrappedApplication}/bin/sweethome3d" \
+          ${pkgs.coreutils}/bin/env \
+          "JAVA_TOOL_OPTIONS=''${JAVA_TOOL_OPTIONS:+$JAVA_TOOL_OPTIONS }-Dcom.eteks.sweethome3d.j3d.version=1.5.2" \
+          "${pkgs.sweethome3d}/bin/sweethome3d" \
           "$@"
         exec ${mv.fast.latest.xpra}/bin/xpra seamless \
           --backend=x11 \
@@ -45,7 +35,7 @@
 
     application = pkgs.symlinkJoin {
       name = "sweethome3d-xpra";
-      paths = [unwrappedApplication];
+      paths = [pkgs.sweethome3d];
       postBuild = ''
         rm "$out/bin/sweethome3d"
         ln -s "${launcher}/bin/sweethome3d" "$out/bin/sweethome3d"

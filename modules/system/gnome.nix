@@ -29,8 +29,6 @@
             advanced-alttab-window-switcher
             always-show-workspace-thumbnails
             focus-changer
-            pano
-            quick-settings-tweaker
           ]);
 
         environment.gnome.excludePackages = with pkgs; [
@@ -62,10 +60,12 @@
           {package = appindicator;}
           {package = blur-my-shell;}
           {package = tiling-assistant;}
+          {package = copyous;}
         ];
       };
 
       home.pointerCursor = {
+        enable = true;
         package = nixosConfig.pointerCursorPackage;
         name = "breeze_cursors";
         size = 24;

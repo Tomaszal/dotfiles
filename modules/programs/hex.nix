@@ -2,7 +2,7 @@
   flake-file.inputs.hex = {
     url = "github:anomalyco/hex";
     inputs = {
-      home-manager.follows = "home-manager-unstable";
+      home-manager.follows = "home-manager";
       nixpkgs.follows = "nixpkgs";
     };
   };

@@ -7,13 +7,13 @@
 }: {
   asyraf-agent-skills = {
     pname = "asyraf-agent-skills";
-    version = "v3.7.0";
+    version = "v3.7.1";
     src = fetchFromGitHub {
       owner = "AsyrafHussin";
       repo = "agent-skills";
-      rev = "v3.7.0";
+      rev = "v3.7.1";
       fetchSubmodules = false;
-      sha256 = "sha256-EMzZi3oTlIwcAZVBhZqrkygEVSAUJxOt0mNy7WWXDss=";
+      sha256 = "sha256-/F33ownY7iEqV8eIYIrFOz/vpqD7m0YnIr4+aIiUdv8=";
     };
   };
   figma-desktop = {
@@ -48,13 +48,13 @@
   };
   pulls-review = {
     pname = "pulls-review";
-    version = "v0.3.5";
+    version = "v0.3.6";
     src = fetchFromGitHub {
       owner = "antfu";
       repo = "pulls.review";
-      rev = "v0.3.5";
+      rev = "v0.3.6";
       fetchSubmodules = false;
-      sha256 = "sha256-CF5f4GxiZ84AhYbnQFx59BIe+sOOSgyLEHXGvXUF9OE=";
+      sha256 = "sha256-eVouamb95ybpHAgc7Zmc9YMxwh4AkSkyXJKCwJ1Zefs=";
     };
   };
   sweethome3d-mcp-plugin = {

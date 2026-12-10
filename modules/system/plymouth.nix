@@ -11,6 +11,5 @@
     # Reduce boot log verbosity
     kernelParams = ["quiet" "rd.udev.log_level=3"];
     consoleLogLevel = 3;
-    initrd.verbose = false;
   };
 }

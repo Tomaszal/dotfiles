@@ -6,7 +6,7 @@
   ...
 }: {
   options.nixos-release = lib.mkOption {
-    default = "26.05";
+    default = "26.11";
   };
 
   config = {

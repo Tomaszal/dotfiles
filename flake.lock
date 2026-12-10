@@ -140,18 +140,18 @@
     "hex": {
       "inputs": {
         "home-manager": [
-          "home-manager-unstable"
+          "home-manager"
         ],
         "nixpkgs": [
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1796729668,
-        "narHash": "sha256-9iFCvnB+Yf4HLR5sh2f1idU5If7KIz0J1Fhm5nSUcTc=",
+        "lastModified": 1796928478,
+        "narHash": "sha256-Me8sx/q9NO1v3M8u18bAEO40GAXO9pzYmeYMf7hyzdg=",
         "owner": "anomalyco",
         "repo": "hex",
-        "rev": "0bc0d8db1405de272ee18320728a89ab95e9ddcc",
+        "rev": "1ac5167a0efc94c8d60b2df6e63eef6834a2821c",
         "type": "github"
       },
       "original": {
@@ -167,37 +167,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1796054176,
-        "narHash": "sha256-x/SIRUpSU0EhjeubHPUexVVUCHiPXn2sgLF+W106x8M=",
+        "lastModified": 1796789813,
+        "narHash": "sha256-xM7h7yqLkcKaEeRxS8BCQp1h+CJFV/e7UpSgYVuA8jc=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "8427ce843886296bcba163ed3c6ed4368a676362",
+        "rev": "2020811f261f0a8257e5da64fcff740fb11e6b2e",
         "type": "github"
       },
       "original": {
         "owner": "nix-community",
-        "ref": "release-26.05",
-        "repo": "home-manager",
-        "type": "github"
-      }
-    },
-    "home-manager-unstable": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796619730,
-        "narHash": "sha256-oTnQZxyHhr3Gi29Qv6jkeM8pAI1H3qezzf3M7te2+pQ=",
-        "owner": "nix-community",
-        "repo": "home-manager",
-        "rev": "b477e688fdb29844e805cc87dd2417875fbdb853",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-community",
-        "ref": "master",
+        "ref": "release-26.11",
         "repo": "home-manager",
         "type": "github"
       }
@@ -254,11 +233,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796632994,
-        "narHash": "sha256-QD2pliGxqkxR3tnsKUY8uxaz2tU99DJZ9oBnXbijzFw=",
+        "lastModified": 1796892309,
+        "narHash": "sha256-wXvZDH4OY4dFYOuGhD0nlzorXDypJL15cLWxl8DyA7U=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "461dff56ddbc1b0bce660a80638014beabf05722",
+        "rev": "e641f80b4ed274d2eafaadef87d9fa8590edd6a0",
         "type": "github"
       },
       "original": {
@@ -269,11 +248,11 @@
     },
     "multiverse": {
       "locked": {
-        "lastModified": 1796612476,
-        "narHash": "sha256-ku0sYDZiWUbBKHxcdnWIpNq/jNcfvN7pzxcESYEPp6c=",
+        "lastModified": 1796880644,
+        "narHash": "sha256-6e5+6cEHHaebkTLTQ5Khmu4aD3zZOhnbmK2aqK8etoM=",
         "owner": "fzakaria",
         "repo": "nixpkgs-multiverse",
-        "rev": "d945039c266008275528dc6701c0504829a01012",
+        "rev": "0b726a55d5fd603a6e75554c2db264262dd815cc",
         "type": "github"
       },
       "original": {
@@ -346,11 +325,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "lastModified": 1796541329,
+        "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
         "type": "github"
       },
       "original": {
@@ -370,11 +349,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796670288,
-        "narHash": "sha256-GWldWJNKAIJnea+9zZ/0qc5mJ9OiFOxc6QJ3W4DCuSo=",
+        "lastModified": 1796928497,
+        "narHash": "sha256-b38y4ww+Zk2ciEURIZcYgWLn7Ucdb1ALGBY7w/VhNpQ=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "f223f06a00b32bdf29251141e75bc70f15623351",
+        "rev": "ee05963f1632e993e0bf8f6f2aa3bdf69ffd31f4",
         "type": "github"
       },
       "original": {
@@ -393,7 +372,6 @@
         "flake-parts": "flake-parts",
         "hex": "hex",
         "home-manager": "home-manager",
-        "home-manager-unstable": "home-manager-unstable",
         "import-tree": "import-tree",
         "keys": "keys",
         "llm-agents": "llm-agents",

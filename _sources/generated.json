@@ -13,12 +13,12 @@
             "name": null,
             "owner": "AsyrafHussin",
             "repo": "agent-skills",
-            "rev": "v3.7.0",
-            "sha256": "sha256-EMzZi3oTlIwcAZVBhZqrkygEVSAUJxOt0mNy7WWXDss=",
+            "rev": "v3.7.1",
+            "sha256": "sha256-/F33ownY7iEqV8eIYIrFOz/vpqD7m0YnIr4+aIiUdv8=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v3.7.0"
+        "version": "v3.7.1"
     },
     "figma-desktop": {
         "cargoLock": null,
@@ -91,12 +91,12 @@
             "name": null,
             "owner": "antfu",
             "repo": "pulls.review",
-            "rev": "v0.3.5",
-            "sha256": "sha256-CF5f4GxiZ84AhYbnQFx59BIe+sOOSgyLEHXGvXUF9OE=",
+            "rev": "v0.3.6",
+            "sha256": "sha256-eVouamb95ybpHAgc7Zmc9YMxwh4AkSkyXJKCwJ1Zefs=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.3.5"
+        "version": "v0.3.6"
     },
     "sweethome3d-mcp-plugin": {
         "cargoLock": null,

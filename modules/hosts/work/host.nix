@@ -1,5 +1,7 @@
 {den, ...}: {
-  den.hosts.x86_64-linux.work.users.tomaszal = {};
+  den.hosts.x86_64-linux.work.users.tomaszal = {
+    userName = "Tomaszal";
+  };
 
   den.aspects.work = {
     nixos = {pkgs, ...}: {

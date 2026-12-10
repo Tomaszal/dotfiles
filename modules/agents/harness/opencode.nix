@@ -1,10 +1,5 @@
-{inputs, ...}: {
+{
   den.aspects.dev.agents.opencode.homeManager = {mv, ...}: {
-    # TODO(NixOS 26.11): Use the release module; remove this override and inputs argument.
-    # OpenCode 2 CLI support: https://github.com/nix-community/home-manager/pull/10105
-    disabledModules = ["programs/opencode.nix"];
-    imports = ["${inputs.home-manager-unstable}/modules/programs/opencode.nix"];
-
     programs.opencode = {
       enable = true;
       mutableSettings = true;

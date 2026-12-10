@@ -1,11 +1,6 @@
-{inputs, ...}: {
+{
   den.aspects.dev.agents.codex = {
     homeManager = {mv, ...}: {
-      # TODO(NixOS 26.11): Use the release module; remove these overrides,
-      # and the inputs argument.
-      disabledModules = ["programs/codex.nix"];
-      imports = ["${inputs.home-manager-unstable}/modules/programs/codex"];
-
       programs.codex = {
         enable = true;
         mutableSettings = true;

@@ -1,17 +1,8 @@
-{
-  den,
-  inputs,
-  ...
-}: {
+{den, ...}: {
   den.aspects.dev.agents.claude-code = {
     includes = [(den.batteries.unfree ["claude-code"])];
 
     homeManager = {mv, ...}: {
-      # TODO(NixOS 26.11): Use the release module; remove these overrides,
-      # and the inputs argument.
-      disabledModules = ["programs/claude-code.nix"];
-      imports = ["${inputs.home-manager-unstable}/modules/programs/claude-code"];
-
       programs.claude-code = {
         enable = true;
         mutableSettings = true;

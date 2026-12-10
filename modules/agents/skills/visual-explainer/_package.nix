@@ -23,7 +23,7 @@ buildNpmPackage {
     '';
   };
 
-  npmDepsHash = "sha256-ySv2rzPOzuoZccIerkz4eu+xAryQ3ZCjSNZWLByBeXU=";
+  npmDepsHash = "sha256-zLOVCFEn4kbaDZPIuHfvD9A7wSgNCQYhNqla744bwL0=";
   npmFlags = ["--legacy-peer-deps"];
   dontNpmBuild = true;
   nativeBuildInputs = [makeWrapper jq];
