@@ -21,7 +21,6 @@
             dconf-editor
             gnome-extension-manager
             gnome-tweaks
-            mission-center
             resources
             showtime
             kooha
