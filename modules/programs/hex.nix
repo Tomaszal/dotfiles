@@ -7,31 +7,70 @@
     };
   };
 
-  den.default.homeManager = {
+  den.default.homeManager = let
+    dictation-hotkey = "F19";
+    paste-last-hotkey = "ctrl+alt+v";
+    capture-hotkey = "F9";
+  in {
     imports = [inputs.hex.homeManagerModules.hex];
 
     programs.hex = {
       enable = true;
       autostart = true;
-      shortcut = "F19";
+      shortcut = dictation-hotkey;
+      settings = {
+        "capture.hotkey" = capture-hotkey;
+        paste_last_hotkey = paste-last-hotkey;
+        indicator_position = "bottom";
+        release_microphone_while_idle = true;
+        "labs.annotate_agent_tools" = true;
+        "labs.clipboard_phrase" = true;
+        "labs.faster_live_text" = true;
+        "labs.gnome_annotate" = true;
+        "labs.gnome_clipboard_restore" = true;
+        "labs.live_text" = true;
+      };
     };
 
     global-shortcuts."anomaly.hex" = [
       {
-        id = "dictation-F19";
+        id = "dictation-${dictation-hotkey}";
         description = "Dictation";
-        binding = "F19";
+        binding = dictation-hotkey;
       }
       {
-        id = "paste-last-CTRL-ALT-v";
+        id = "paste-last-${builtins.replaceStrings ["ctrl+" "alt+"] ["CTRL-" "ALT-"] paste-last-hotkey}";
         description = "Paste last dictation";
-        binding = "<Control><Alt>v";
+        binding = builtins.replaceStrings ["ctrl+" "alt+"] ["<Control>" "<Alt>"] paste-last-hotkey;
       }
       {
-        id = "capture-F9";
+        id = "capture-${capture-hotkey}";
         description = "Annotate";
-        binding = "F9";
+        binding = capture-hotkey;
       }
     ];
+  };
+
+  den.aspects.dev.agents.homeManager = {
+    config,
+    lib,
+    ...
+  }: {
+    programs.agent-skills = {
+      sources.hex = {
+        path = inputs.hex.outPath;
+        subdir = "skills";
+      };
+      skills.enable = ["hex-annotate" "hex-personal-commands"];
+    };
+
+    programs.mcp = {
+      enable = true;
+      servers.hex = {
+        command = lib.getExe config.programs.hex.package;
+        args = ["mcp"];
+        enabled = true;
+      };
+    };
   };
 }
