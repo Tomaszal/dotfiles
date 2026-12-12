@@ -32,6 +32,7 @@
           ]);
 
         environment.gnome.excludePackages = with pkgs; [
+          gnome-software
           gnome-system-monitor
           gnome-tour
           totem
