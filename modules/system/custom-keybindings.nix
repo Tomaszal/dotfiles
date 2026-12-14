@@ -64,11 +64,12 @@ with lib; {
           ]
         ];
 
-      globalSettings = mapAttrs' (appId: shortcuts:
-        nameValuePair "org/gnome/settings-daemon/global-shortcuts/${appId}" {
-          shortcuts = mkArray "(sa{sv})" (map formatGlobalShortcut shortcuts);
-        })
-      global-shortcuts;
+      globalSettings =
+        mapAttrs' (appId: shortcuts:
+          nameValuePair "org/gnome/settings-daemon/global-shortcuts/${appId}" {
+            shortcuts = mkArray "(sa{sv})" (map formatGlobalShortcut shortcuts);
+          })
+        global-shortcuts;
     in {
       dconf.settings = settings // media-keys // globalSettings;
 

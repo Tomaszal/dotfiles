@@ -33,11 +33,12 @@
       builtins.hashString "sha256"
       (builtins.toJSON (mapAttrs (_: script: builtins.hashFile "sha256" script.source) scripts));
 
-    scriptModules = mapAttrsToList (name: script:
-      pkgs.writeTextDir
-      "${extensionPath}/scripts/${name}.js"
-      (builtins.readFile script.source))
-    scripts;
+    scriptModules =
+      mapAttrsToList (name: script:
+        pkgs.writeTextDir
+        "${extensionPath}/scripts/${name}.js"
+        (builtins.readFile script.source))
+      scripts;
 
     extensionJs =
       replaceStrings

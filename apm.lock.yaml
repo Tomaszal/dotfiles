@@ -1,5 +1,5 @@
 lockfile_version: '4'
-apm_version: 0.39.2
+apm_version: 0.40.0
 manifest_targets:
 - claude
 - codex
@@ -32,7 +32,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: null
+  content_hash: sha256:6a325e804f6a7566f90c178c6b2e401279fb769b29040834cfe0b2e153d0a286
 - kind: uri
   target: mcp
   value: nixos
@@ -41,7 +41,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: null
+  content_hash: sha256:d8a350caff66f92259512cc592f7c38292385c4cf0db9912b48e1e2efc0d9890
 - kind: uri
   target: mcp
   value: nixos
@@ -50,7 +50,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: null
+  content_hash: sha256:ca94163058d71593d2f7af05b1c7174175b54098dd679e997ec19fbea0cdb2be
 mcp_servers:
 - nixos
 mcp_configs:

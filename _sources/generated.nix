@@ -37,13 +37,13 @@
   };
   ponytail = {
     pname = "ponytail";
-    version = "v5.3.3";
+    version = "v5.4.0";
     src = fetchFromGitHub {
       owner = "DietrichGebert";
       repo = "ponytail";
-      rev = "v5.3.3";
+      rev = "v5.4.0";
       fetchSubmodules = false;
-      sha256 = "sha256-CY0EifTY0UVc6/FPGVJjEfYEf/8QLsINQmoYYKZYh98=";
+      sha256 = "sha256-kNRJM+H0I8UQxFu32lFKUZIgwU7jwZzi5vlVH7XzuAg=";
     };
   };
   pulls-review = {

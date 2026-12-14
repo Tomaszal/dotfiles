@@ -70,12 +70,12 @@
             "name": null,
             "owner": "DietrichGebert",
             "repo": "ponytail",
-            "rev": "v5.3.3",
-            "sha256": "sha256-CY0EifTY0UVc6/FPGVJjEfYEf/8QLsINQmoYYKZYh98=",
+            "rev": "v5.4.0",
+            "sha256": "sha256-kNRJM+H0I8UQxFu32lFKUZIgwU7jwZzi5vlVH7XzuAg=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v5.3.3"
+        "version": "v5.4.0"
     },
     "pulls-review": {
         "cargoLock": null,
