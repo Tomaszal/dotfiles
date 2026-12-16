@@ -18,5 +18,10 @@
         trust = "full";
       }
     ];
+
+    ssh.settings."forgejo.home.arpa" = {
+      IdentitiesOnly = true;
+      IdentityFile = "${inputs.keys.ssh.yubikey.piv-agent.touch-policy.never}";
+    };
   };
 }
