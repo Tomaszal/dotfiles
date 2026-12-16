@@ -35,6 +35,14 @@
       sha256 = "sha256-ptb/D+74lo0JKse+QCCSVxWzhlqYbqY71lbrulchvNM=";
     };
   };
+  pangolin-client = {
+    pname = "pangolin-client";
+    version = "0.4.2";
+    src = fetchurl {
+      url = "https://github.com/fosrl/windows-linux/releases/download/linux-0.4.2/pangolin-client-amd64-0.4.2.tar.gz";
+      sha256 = "sha256-TUH1gjiwThyDASNlEM7YCAudrLjJoKCh2OWUPIFUYNE=";
+    };
+  };
   ponytail = {
     pname = "ponytail";
     version = "v5.4.0";

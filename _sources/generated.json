@@ -56,6 +56,21 @@
         },
         "version": "v0.5.0"
     },
+    "pangolin-client": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "pangolin-client",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-TUH1gjiwThyDASNlEM7YCAudrLjJoKCh2OWUPIFUYNE=",
+            "type": "url",
+            "url": "https://github.com/fosrl/windows-linux/releases/download/linux-0.4.2/pangolin-client-amd64-0.4.2.tar.gz"
+        },
+        "version": "0.4.2"
+    },
     "ponytail": {
         "cargoLock": null,
         "date": null,

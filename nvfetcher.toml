@@ -15,6 +15,12 @@ fetch.url = "https://github.com/IliyaBrook/figma-linux/releases/download/$ver/fi
 src.github = "ayghri/i-have-adhd"
 fetch.github = "ayghri/i-have-adhd"
 
+[pangolin-client]
+src.github_tag = "fosrl/windows-linux"
+src.include_regex = '^linux-[0-9]+\.[0-9]+\.[0-9]+$'
+src.prefix = "linux-"
+fetch.url = "https://github.com/fosrl/windows-linux/releases/download/linux-$ver/pangolin-client-amd64-$ver.tar.gz"
+
 [pulls-review]
 src.github = "antfu/pulls.review"
 fetch.github = "antfu/pulls.review"
