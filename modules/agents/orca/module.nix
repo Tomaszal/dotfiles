@@ -8,8 +8,6 @@
     ...
   }: let
     orca = inputs'.llm-agents.packages.orca;
-    # The desktop computer-use bridge spawns python3 outside the development shell.
-    computerPython = pkgs.python3.withPackages (ps: [ps.pygobject3]);
     orcaLauncher = pkgs.symlinkJoin {
       name = "orca-launcher-${orca.version}";
       paths = [orca];
@@ -19,8 +17,7 @@
         # Fish's terminal query replies can reach Codex after the shell hands over the PTY.
         makeWrapper ${orca}/bin/orca-ide "$out/bin/orca-ide" \
           --suffix fish_features , no-query-term \
-          --prefix PATH : ${lib.makeBinPath [computerPython mv.fast.latest.wl-clipboard pkgs.libsecret mv.fast.latest.ffmpeg]} \
-          --prefix GI_TYPELIB_PATH : ${lib.makeSearchPath "lib/girepository-1.0" (map lib.getLib [pkgs.at-spi2-core pkgs.gtk3 pkgs.gdk-pixbuf])}
+          --prefix PATH : ${lib.makeBinPath [mv.fast.latest.ffmpeg]}
       '';
     };
     workspaces = "${config.home.homeDirectory}/orca/workspaces";
