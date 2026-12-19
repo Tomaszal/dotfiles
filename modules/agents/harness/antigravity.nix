@@ -21,10 +21,13 @@
     home.file.".gemini/config/AGENTS.md".source = ../instructions.md;
     programs.agent-skills.targets.antigravity.enable = true;
 
-    # agy acp reads file grants from the shared config.
+    # agy acp reads file grants and AI credit fallback from the shared config.
     home.activation.antigravity-shared-settings = lib.hm.dag.entryAfter ["writeBoundary"] (
       mergeSettings "config/config.json" {
-        userSettings.globalPermissionGrants.allow = [storeReadRule];
+        userSettings = {
+          globalPermissionGrants.allow = [storeReadRule];
+          useAiCredits = true;
+        };
       } ''
         $dynamic * $static
         | .userSettings.globalPermissionGrants.allow = (
