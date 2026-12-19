@@ -88,6 +88,7 @@ in {
       };
 
       # SSH integration
+      systemd.user.sessionVariables.SSH_AUTH_SOCK = lib.mkIf agent.ssh "\${SSH_AUTH_SOCK:-${ssh-socket}}";
       home.sessionVariablesExtra = lib.mkIf agent.ssh ''
         if [[ -z "$SSH_AUTH_SOCK" ]]; then
           export SSH_AUTH_SOCK=${ssh-socket}
