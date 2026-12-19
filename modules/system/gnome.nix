@@ -60,7 +60,6 @@
           {package = bing-wallpaper-changer;}
           {package = appindicator;}
           {package = blur-my-shell;}
-          {package = tiling-assistant;}
           {package = copyous;}
         ];
       };
