@@ -1,5 +1,5 @@
 lockfile_version: '4'
-apm_version: 0.40.0
+apm_version: 0.42.0
 manifest_targets:
 - claude
 - codex
@@ -14,7 +14,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:ea61fb1b4c00dc8650135c74fb2b99ffd79821c26b2a43873a9e328e0663fc54
+  content_hash: sha256:c4ec69c5ee76a48fa76e72d9092b26a8af9e080cb24b20d4b83b4fa3e57efca8
 - kind: project-relative
   target: claude
   value: .claude/rules/moon.md
@@ -70,5 +70,5 @@ local_deployed_files:
 - .claude/rules/general.md
 - .claude/rules/moon.md
 local_deployed_file_hashes:
-  .claude/rules/general.md: sha256:ea61fb1b4c00dc8650135c74fb2b99ffd79821c26b2a43873a9e328e0663fc54
+  .claude/rules/general.md: sha256:c4ec69c5ee76a48fa76e72d9092b26a8af9e080cb24b20d4b83b4fa3e57efca8
   .claude/rules/moon.md: sha256:bc47383d762789fcb550b85d4d38e6accec8cf62a0984ed7512d6d3b5659278b
