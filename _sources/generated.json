@@ -133,5 +133,26 @@
             "type": "github"
         },
         "version": "v0.16.0"
+    },
+    "yubikey-agent": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "yubikey-agent",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "FiloSottile",
+            "repo": "yubikey-agent",
+            "rev": "v0.2.0",
+            "sha256": "sha256-YIIw2pqEoG1jZs9uQfhaXM5Tfj6aXTIrpQ4UrAbY/nY=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "v0.2.0"
     }
 }

@@ -197,20 +197,12 @@
       }
     },
     "keys": {
-      "inputs": {
-        "flake-parts": [
-          "flake-parts"
-        ],
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
       "locked": {
-        "lastModified": 1712014418,
-        "narHash": "sha256-JHjFUejQafEEex5cSUDVUGUgjlYBHFRjptaFUetLF2M=",
+        "lastModified": 1797985737,
+        "narHash": "sha256-g43IRhtt7FkfYhA9ksbCB+1J3VoKXVogeHME6Ue/OH4=",
         "owner": "tomaszal",
         "repo": "keys",
-        "rev": "9d841cff8091693e1c557d69a67da42ecf1c154b",
+        "rev": "4d9846c6413a99e64f2d77d692b394dca209653c",
         "type": "github"
       },
       "original": {

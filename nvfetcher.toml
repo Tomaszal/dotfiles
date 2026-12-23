@@ -31,3 +31,7 @@ fetch.url = "https://github.com/grimashevich/sweethome3d-mcp-server/releases/dow
 [visual-explainer]
 src.github = "nicobailon/visual-explainer"
 fetch.github = "nicobailon/visual-explainer"
+
+[yubikey-agent]
+src.github_tag = "FiloSottile/yubikey-agent"
+fetch.github = "FiloSottile/yubikey-agent"

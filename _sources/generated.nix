@@ -76,4 +76,15 @@
       sha256 = "sha256-Jneuxpuy+Ts41YTJBaKvgwgMQNqAwfGp6tYnJNP0Ie4=";
     };
   };
+  yubikey-agent = {
+    pname = "yubikey-agent";
+    version = "v0.2.0";
+    src = fetchFromGitHub {
+      owner = "FiloSottile";
+      repo = "yubikey-agent";
+      rev = "v0.2.0";
+      fetchSubmodules = false;
+      sha256 = "sha256-YIIw2pqEoG1jZs9uQfhaXM5Tfj6aXTIrpQ4UrAbY/nY=";
+    };
+  };
 }

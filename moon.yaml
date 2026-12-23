@@ -68,6 +68,8 @@ tasks:
         type: cleanup
       - target: rehash/visual-explainer
         type: cleanup
+      - target: rehash/yubikey-agent
+        type: cleanup
     preset: utility
 
   rehash/pulls-review:
@@ -79,6 +81,13 @@ tasks:
 
   rehash/visual-explainer:
     command: nix-update --flake --version=skip --no-src --generate-lockfile visual-explainer
+    deps:
+      - target: nix/format
+        type: cleanup
+    preset: utility
+
+  rehash/yubikey-agent:
+    command: nix-update --flake --version=skip --no-src yubikey-agent
     deps:
       - target: nix/format
         type: cleanup

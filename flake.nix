@@ -39,13 +39,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     import-tree.url = "github:denful/import-tree";
-    keys = {
-      url = "github:tomaszal/keys";
-      inputs = {
-        flake-parts.follows = "flake-parts";
-        nixpkgs.follows = "nixpkgs";
-      };
-    };
+    keys.url = "github:tomaszal/keys";
     llm-agents = {
       url = "github:numtide/llm-agents.nix";
       inputs = {
