@@ -1,0 +1,72 @@
+--- a/src/commands.c
++++ b/src/commands.c
+@@ -25,6 +25,8 @@
+ #include <stdlib.h>
+ #include <errno.h>
+ #include <unistd.h>
++#include <fcntl.h>
++#include <sys/stat.h>
+ 
+ #include <pcsclite.h>
+ #include <ifdhandler.h>
+@@ -1320,6 +1322,30 @@
+  *					CmdXfrBlock
+  *
+  ****************************************************************************/
++static __thread int yk_touch_state = 0; /* 0: none, 1: eligible, 2: waiting */
++
++static void yk_touch_write(int waiting)
++{
++	int fd = open("/run/pcscd/yubikey-touch",
++		O_WRONLY | O_CREAT | O_TRUNC | O_CLOEXEC | O_NOFOLLOW, 0644);
++	if (fd < 0)
++		return;
++	if (fchmod(fd, 0644) == 0 && write(fd, waiting ? "1\n" : "0\n", 2) < 0)
++		(void)0;
++	close(fd);
++}
++
++static int yk_is_touch_command(const _ccid_descriptor *desc,
++	unsigned int tx_length, const unsigned char tx_buffer[])
++{
++	if (GET_VENDOR(desc->readerID) != 0x1050 || tx_length < 2)
++		return 0;
++	unsigned char ins = tx_buffer[1];
++	/* PIV GENERAL AUTHENTICATE, OpenPGP PSO/AUTH, OATH CALCULATE (exclude SELECT P1=0x04) */
++	return ins == 0x87 || ins == 0x2A || ins == 0x88 || ins == 0xA2
++		|| (ins == 0xA4 && tx_length >= 3 && tx_buffer[2] == 0x00);
++}
++
+ RESPONSECODE CmdXfrBlock(CcidDesc * ccid_reader, unsigned int tx_length,
+ 	unsigned char tx_buffer[], unsigned int *rx_length,
+ 	unsigned char rx_buffer[], int protocol)
+@@ -1327,6 +1353,7 @@
+ 	RESPONSECODE return_value = IFD_SUCCESS;
+ 	_ccid_descriptor *ccid_descriptor = &ccid_reader->device.ccid;
+ 
++	yk_touch_state = yk_is_touch_command(ccid_descriptor, tx_length, tx_buffer);
+ 	/* APDU or TPDU? */
+ 	switch (ccid_descriptor->dwFeatures & CCID_CLASS_EXCHANGE_MASK)
+ 	{
+@@ -1368,6 +1395,9 @@
+ 			return_value = IFD_COMMUNICATION_ERROR;
+ 	}
+ 
++	if (yk_touch_state == 2)
++		yk_touch_write(0);
++	yk_touch_state = 0;
+ 	return return_value;
+ } /* CmdXfrBlock */
+ 
+@@ -1640,6 +1670,11 @@
+ 	if (cmd[STATUS_OFFSET] & CCID_TIME_EXTENSION)
+ 	{
+ 		DEBUG_COMM2("Time extension requested: 0x%02X", cmd[ERROR_OFFSET]);
++		if (yk_touch_state == 1)
++		{
++			yk_touch_state = 2;
++			yk_touch_write(1);
++		}
+ 
+ 		/* compute the new value of read timeout */
+ 		if (cmd[ERROR_OFFSET] > 0)
