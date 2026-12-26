@@ -35,6 +35,27 @@
         },
         "version": "126.10.10"
     },
+    "forgejo-cli-ex": {
+        "cargoLock": null,
+        "date": "2026-12-16",
+        "extract": null,
+        "name": "forgejo-cli-ex",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "JKamsker",
+            "repo": "forgejo-cli-ex",
+            "rev": "e6ac30f70b282e59f9a86090e0043f959be54a8e",
+            "sha256": "sha256-CaIItMmWtJkolQacNjTIUqdUrA4gFdf6QDNZDPHvRk8=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "e6ac30f70b282e59f9a86090e0043f959be54a8e"
+    },
     "i-have-adhd": {
         "cargoLock": null,
         "date": null,

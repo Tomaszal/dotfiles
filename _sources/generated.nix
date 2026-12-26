@@ -24,6 +24,18 @@
       sha256 = "sha256-Qc1VIbRsVse91Hb0OtheY7KheoPObkvJkwxF4ZppGxk=";
     };
   };
+  forgejo-cli-ex = {
+    pname = "forgejo-cli-ex";
+    version = "e6ac30f70b282e59f9a86090e0043f959be54a8e";
+    src = fetchFromGitHub {
+      owner = "JKamsker";
+      repo = "forgejo-cli-ex";
+      rev = "e6ac30f70b282e59f9a86090e0043f959be54a8e";
+      fetchSubmodules = false;
+      sha256 = "sha256-CaIItMmWtJkolQacNjTIUqdUrA4gFdf6QDNZDPHvRk8=";
+    };
+    date = "2026-12-16";
+  };
   i-have-adhd = {
     pname = "i-have-adhd";
     version = "v0.5.0";

@@ -11,6 +11,10 @@ fetch.github = "AsyrafHussin/agent-skills"
 src.github = "IliyaBrook/figma-linux"
 fetch.url = "https://github.com/IliyaBrook/figma-linux/releases/download/$ver/figma-desktop-$ver-amd64.AppImage"
 
+[forgejo-cli-ex]
+src.git = "https://github.com/JKamsker/forgejo-cli-ex.git"
+fetch.github = "JKamsker/forgejo-cli-ex"
+
 [i-have-adhd]
 src.github = "ayghri/i-have-adhd"
 fetch.github = "ayghri/i-have-adhd"

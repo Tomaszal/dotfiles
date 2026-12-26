@@ -64,11 +64,20 @@ tasks:
 
   rehash:
     deps:
+      - target: rehash/forgejo-cli-ex
+        type: cleanup
       - target: rehash/pulls-review
         type: cleanup
       - target: rehash/visual-explainer
         type: cleanup
       - target: rehash/yubikey-agent
+        type: cleanup
+    preset: utility
+
+  rehash/forgejo-cli-ex:
+    command: nix-update --flake --version=skip --no-src forgejo-cli-ex
+    deps:
+      - target: nix/format
         type: cleanup
     preset: utility
 
