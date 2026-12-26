@@ -29,6 +29,8 @@
         "labs.gnome_annotate" = true;
         "labs.gnome_clipboard_restore" = true;
         "labs.live_text" = true;
+        "labs.sound_alike_vocabulary" = true;
+        "labs.tech_words" = true;
       };
     };
 
@@ -61,7 +63,7 @@
         path = inputs.hex.outPath;
         subdir = "skills";
       };
-      skills.enable = ["hex-annotate" "hex-personal-commands"];
+      skills.enable = ["hex" "hex-annotate" "hex-personal-commands"];
     };
 
     programs.mcp = {
