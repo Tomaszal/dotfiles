@@ -34,7 +34,9 @@
     ...
   }: let
     host = "forgejo.tomaszal.com";
-    sshHost = "forgejo.home.arpa:2222";
+    sshDomain = "forgejo.home.arpa";
+    sshPort = 2222;
+    sshHost = "${sshDomain}:${toString sshPort}";
   in {
     home.packages = [
       mv.fast.latest.forgejo-cli
@@ -42,7 +44,14 @@
     ];
     home.sessionVariables.FJ_FALLBACK_HOST = "https://${host}";
 
+    programs.ssh.settings.${host} = {
+      HostName = sshDomain;
+      Port = sshPort;
+      User = "git";
+    };
+
     # forgejo-cli stores aliases and default_ssh alongside API tokens in keys.json.
+    # fj resolves HostName from ~/.ssh/config, so alias both with and without the SSH port.
     home.activation.forgejo-cli-settings = lib.hm.dag.entryAfter ["writeBoundary"] (
       lib.hm.generators.mkImpureConfigMerger {
         inherit pkgs;
@@ -51,7 +60,10 @@
         mode = "600";
         path = "${config.xdg.dataHome}/forgejo-cli/keys.json";
         staticSettings = (pkgs.formats.json {}).generate "forgejo-cli-settings.json" {
-          aliases.${sshHost} = host;
+          aliases = {
+            ${sshDomain} = host;
+            ${sshHost} = host;
+          };
           default_ssh = [host];
         };
         jqOperation = ''
